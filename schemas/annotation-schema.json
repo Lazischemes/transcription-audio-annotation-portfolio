@@ -1,0 +1,28 @@
+{
+  "recording_id": "demo-en-001",
+  "language": "en",
+  "locale": "en",
+  "transcription_style": "clean_verbatim",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "speaker_id": "S1",
+      "text": "Good morning. Thank you for calling.",
+      "labels": ["speech"],
+      "confidence": 1.0
+    },
+    {
+      "start": 2.5,
+      "end": 5.2,
+      "speaker_id": "S2",
+      "text": "Hello. I need help checking a payment.",
+      "labels": ["speech"],
+      "confidence": 1.0
+    }
+  ],
+  "notes": [
+    "Fictional demonstration data only.",
+    "Timestamps are illustrative and not audio-aligned."
+  ]
+}
